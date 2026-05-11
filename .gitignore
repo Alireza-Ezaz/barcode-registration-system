@@ -1,0 +1,19 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/routers/__pycache__/
+backend/app/services/__pycache__/
+backend/**/__pycache__/
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+
+# Generated barcode images (recreated by seeder or at runtime)
+backend/static/barcodes/*.png
+
+# Env files
+backend/.env
+
+# macOS
+.DS_Store
